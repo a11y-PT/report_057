@@ -1,5 +1,5 @@
 ---
-website: "Plataforma de indicadores, estatísticas e dados abertos da Justiça"          # Entre as aspas escreve o nome do website
+website: "Números da Justiça - Plataforma de indicadores, estatísticas e dados abertos da Justiça"          # Entre as aspas escreve o nome do website
 date: "29/04/2026"                    # Entre as aspas escreve a data de criação do 1º relatório. Os restantes estão no histórico
 uri: "https://numeros.justica.gov.pt/"   # Entre as aspas escreve o domínio do website
 a11y_statement: "https://numeros.justica.gov.pt/declaracao-de-acessibilidade-e-usabilidade" # Entre as aspas escreve o URL da Declaração de Acessibilidade do website
